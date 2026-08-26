@@ -1,0 +1,7 @@
+COPY INTO TRANSACTIONS
+FROM @transactions_stage
+FILE_FORMAT = (
+    TYPE = CSV
+    SKIP_HEADER = 1
+    FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+);
